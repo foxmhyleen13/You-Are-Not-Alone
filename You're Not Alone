@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healing & Awareness</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background: #f7f7f7;
+      color: #222;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      max-width: 700px;
+      margin: 15px auto 0;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #1a252f;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+      background: white;
+    }
+
+    h2 {
+      color: #2c3e50;
+    }
+
+    .card {
+      background: #f0f0f0;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .tagline {
+      font-style: italic;
+      color: #444;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Healing, Awareness & Breaking Cycles</h1>
+  <p>
+    A personal space dedicated to sharing lived experience, raising awareness about emotional neglect and family pressure,
+    and supporting others navigating similar journeys.
+  </p>
+</header>
+
+<nav>
+  <a href="#story">My Story</a>
+  <a href="#patterns">Common Patterns</a>
+  <a href="#resources">Resources</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="story">
+  <h2>My Story</h2>
+  <div class="card">
+    <p>
+      I grew up in a household where achievement was prioritized over emotional well-being.
+      Over time, I began to understand how that shaped my identity, relationships, and mental health.
+    </p>
+    <p>
+      This space is not about blame — it is about awareness, healing, and breaking generational cycles
+      so that others don’t feel alone in their experiences.
+    </p>
+  </div>
+</section>
+
+<section id="patterns">
+  <h2>Common Patterns I Explore</h2>
+  <div class="card">
+    <ul>
+      <li>Emotional neglect or dismissal</li>
+      <li>Pressure to achieve at all costs</li>
+      <li>Lack of emotional validation</li>
+      <li>Fear-based communication</li>
+      <li>Conditional approval or love</li>
+      <li>Struggles with boundaries and independence</li>
+    </ul>
+    <p class="tagline">
+      These experiences are not limited to one culture — they show up in many families in different forms.
+    </p>
+  </div>
+</section>
+
+<section id="resources">
+  <h2>Healing & Support Resources</h2>
+  <div class="card">
+    <ul>
+      <li>Therapy and trauma-informed counseling</li>
+      <li>Books on childhood emotional neglect</li>
+      <li>Support communities on Reddit and online forums</li>
+      <li>Mindfulness and emotional regulation tools</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact / Connect</h2>
+  <div class="card">
+    <p>
+      If you resonate with this content or want to share your story, you can reach out anonymously.
+    </p>
+    <p>
+      Email: yourname@email.com (replace this)
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Healing & Awareness Project — All stories shared with intention and respect.
+</footer>
+
+</body>
+</html>
